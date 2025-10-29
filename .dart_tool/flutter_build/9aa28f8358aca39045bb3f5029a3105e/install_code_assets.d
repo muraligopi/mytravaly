@@ -1,0 +1,1 @@
+ /Users/gopinath/Downloads/work/my_travaly/mytravaly/.dart_tool/flutter_build/9aa28f8358aca39045bb3f5029a3105e/native_assets.json: 
